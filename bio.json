@@ -1,0 +1,54 @@
+{
+  "basics": {
+    "name": "Alexa Thea S. Deleña",
+    "label": "Computer Engineering Student",
+    "picture": "/img/profile-placeholder.png",
+    "email": "alexatheadelena@gmail.com",
+    "summary": "I'm a computer engineering student from Davao City, with a hands-on love for building things from the ground up. My coursework in Python programming, discrete mathematics, and physics gives me a solid foundation, but I learn best by tinkering, whether that's configuring networks, working with hardware, or hosting and modding game servers.",
+    "location": {
+      "address": "Cabantian",
+      "city": "Davao City",
+      "countryCode": "Philippines"
+    },
+    "profiles": []
+  },
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "name": "Tools and Frameworks",
+      "keywords": [
+        "Flet",
+        "Git/GitHub",
+        "unittest",
+        "PyInstaller",
+        "Inno Setup"
+      ]
+    },
+    {
+      "name": "Hands-on",
+      "keywords": [
+        "Network configuration",
+        "Hardware",
+        "Game server hosting and modding"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "LPU Davao, Davao City, Philippines",
+      "area": "Computer Engineering (expected 2029)",
+      "studyType": "B.S.",
+      "endDate": "2029",
+      "courses": [
+        "Python Programming",
+        "Discrete Mathematics",
+        "Physics"
+      ]
+    }
+  ]
+}
