@@ -2,7 +2,7 @@
 
 My personal portfolio website, built with [Jekyll](https://jekyllrb.com) and the [techfolios](https://github.com/techfolios/template) template. It shows who I am, the projects I've worked on, and my resume.
 
-**Live site:** https://Leeexxx367.github.io
+**Live site:** [https://Leeexxx367.github.io](https://leeexxx367.github.io/Portfolio/)
 
 ## About me
 
